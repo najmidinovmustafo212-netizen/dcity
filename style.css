@@ -1,0 +1,31 @@
+.d1{
+display: flex;
+align-items: center;
+gap: 20px;
+}
+.d2{
+display: flex;
+align-items: center;
+gap: 10px;
+}
+button{
+    width: 10%;
+    height: 10%;
+border: 1px;
+background-color: tomato;
+border-radius: 6px;
+
+}
+.cart{
+    width: 100%;
+border: 1px solid whitesmoke;
+background-color: whitesmoke;
+display: flex;
+align-items: center;
+gap: 10px;
+}
+.child{
+display: flex;
+align-items: center;
+gap: 50px;
+}
